@@ -18,7 +18,5 @@ class Solution:
             for tokens in tokenized_sentences
         ]
 
-        print(tensors)
-
         return nn.utils.rnn.pad_sequence(tensors, batch_first=True, padding_value=0)
 
