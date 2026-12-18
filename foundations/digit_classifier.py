@@ -12,7 +12,7 @@ class Solution(nn.Module):
         self.dropout = nn.Dropout(0.2)
         self.fc2 = nn.Linear(512, 10)
         self.sigmoid = nn.Sigmoid()
-        pass
+        
 
     def forward(self, images: TensorType[float]) -> TensorType[float]:
         torch.manual_seed(0)
